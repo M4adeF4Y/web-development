@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internet Speed Test</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        text-align: center;
+        width: 350px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    button {
+        padding: 12px 24px;
+        font-size: 16px;
+        border: none;
+        border-radius: 6px;
+        background: #0078d7;
+        color: white;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #005ea6;
+    }
+
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Internet Speed Test</h2>
+    <button onclick="speedTest()">Start Test</button>
+    <div id="result">Click Start Test</div>
+</div>
+
+<script>
+function speedTest() {
+    const imageAddr =
+        "https://upload.wikimedia.org/wikipedia/commons/3/3f/Fronalpstock_big.jpg";
+    
+    const downloadSize = 14679474; // bytes (approximate image size)
+
+    let startTime, endTime;
+    const download = new Image();
+
+    startTime = new Date().getTime();
+
+    download.onload = function () {
+        endTime = new Date().getTime();
+
+        const duration = (endTime - startTime) / 1000;
+        const bitsLoaded = downloadSize * 8;
+        const speedBps = bitsLoaded / duration;
+        const speedMbps = (speedBps / 1024 / 1024).toFixed(2);
+
+        document.getElementById("result").innerHTML =
+            `Speed: ${speedMbps} Mbps`;
+    };
+
+    download.onerror = function () {
+        document.getElementById("result").innerHTML =
+            "Error testing speed";
+    };
+
+    download.src = imageAddr + "?nnn=" + startTime;
+    document.getElementById("result").innerHTML = "Testing...";
+}
+</script>
+
+</body>
+</html>
