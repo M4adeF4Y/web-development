@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - Speedly</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="new.html"><span class="brand-mark">↗</span> Speedly</a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="new.html">Speed Test</a>
+                <a class="active" href="results.html">Results</a>
+                <a href="tips.html">Tips</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container page-hero">
+            <p class="eyebrow">Your history</p>
+            <h1>Speed <span class="gradient-text">results.</span></h1>
+            <p class="lead">Your latest tests are stored privately in this browser so you can compare your connection over time.</p>
+        </section>
+
+        <section class="container section">
+            <div class="panel">
+                <div class="history" id="history"></div>
+                <div class="empty" id="emptyState">No tests yet. Run a speed test to create your first result.</div>
+            </div>
+        </section>
+
+        <section class="container section">
+            <div class="cta">
+                <div><h2>Ready for another check?</h2><p>Test your connection again and compare the new sample.</p></div>
+                <a class="button" href="new.html">Run speed test</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner"><span>© 2026 Speedly</span><span>Results stay on your device.</span></div>
+    </footer>
+
+    <script>
+        const historyElement = document.getElementById("history");
+        const emptyState = document.getElementById("emptyState");
+        const history = JSON.parse(localStorage.getItem("speedlyHistory") || "[]");
+
+        if (history.length) {
+            emptyState.hidden = true;
+            history.forEach((item) => {
+                const row = document.createElement("div");
+                row.className = "history-row";
+                row.innerHTML =
+                    '<strong>' + item.speed + ' Mbps</strong>' +
+                    '<span>' + item.ping + ' ms ping</span>' +
+                    '<span>' + item.quality + '</span>' +
+                    '<span>' + new Date(item.date).toLocaleDateString() + '</span>';
+                historyElement.appendChild(row);
+            });
+        }
+    </script>
+</body>
+</html>
