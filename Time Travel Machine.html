@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Time Travel Machine</title>
+  <style>
+    body {
+      background-color: #0d1117;
+      color: #00ffcc;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .time-machine {
+      background: #161b22;
+      padding: 25px 35px;
+      border: 2px solid #00ffcc;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+      text-align: center;
+    }
+    input[type="date"] {
+      background: #0d1117;
+      color: #00ffcc;
+      border: 1px solid #00ffcc;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 16px;
+      border-radius: 5px;
+      margin: 15px 0;
+      color-scheme: dark;
+    }
+    button {
+      background: #00ffcc;
+      color: #0d1117;
+      border: none;
+      padding: 10px 20px;
+      font-weight: bold;
+      font-family: inherit;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #00ccaa;
+    }
+    #status {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #ffaa00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="time-machine">
+    <h2>⏳ TIME CIRCUITS</h2>
+    <input type="date" id="target-date">
+    <br>
+    <button onclick="travel()">JUMP</button>
+    <p id="status">Select a destination date</p>
+  </div>
+
+  <script>
+    function travel() {
+      const date = document.getElementById('target-date').value;
+      const status = document.getElementById('status');
+      status.textContent = date ? `🚀 Jumped to: ${date}` : '⚠️ Enter a valid date!';
+    }
+  </script>
+
+  <script src="Time Travel Machine.js"></script>
+
+</body>
+</html>
