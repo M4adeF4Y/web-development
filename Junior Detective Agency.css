@@ -1,0 +1,54 @@
+body {
+  background: repeating-linear-gradient( 45deg, #252525 0px, #252525 30px, #353535 30px, #353535 60px );
+  font-family: Arial;
+  text-align: center;
+  color: gold;
+  min-height: 100vh;
+}
+
+.form {
+  background-color: black;
+  padding: 20px;
+  max-width: 350px;
+  margin: auto;
+  border: 2px solid gold;
+}
+
+input {
+  padding: 8px;
+  width: 130px;
+  background-color: lightyellow;
+  border: 2px solid orange;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  max-width: 450px;
+  margin: 30px auto;
+  background: linear-gradient(gold, orange);
+  border: 5px solid black;
+  border-radius: 15px;
+  color: black;
+  box-shadow: 0 0 15px gold;
+}
+
+.photo {
+  padding: 15px;
+}
+
+.photo img {
+  border: 10px solid black;
+  border-radius: 10px;
+}
+
+.information {
+  text-align: left;
+  padding: 15px;
+}
+
+h4 {
+  background-color: darkgreen;
+  color: white;
+  padding: 8px;
+}
