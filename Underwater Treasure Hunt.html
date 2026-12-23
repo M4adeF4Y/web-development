@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Underwater Treasure Hunt.css">
+    <title>Underwater Treasure Hunt</title>
+</head>
+<body>
+    <h1>Welcome to Underwater Treasure Hunt</h1>
+  
+     <h2>Coins:
+       <span id="score">0</span>
+     </h2>
+     
+     <p id="message" >Explore the treasure chests</p>
+
+     <div class="ocean">
+        <img id="chestbox1" src="./t.closed (2).png" alt="closed.chest" height="160" width="160"
+        onmouseover="showClue('something is shining')"
+        onmouseout="hideClue()"
+        onclick="openchest('chestbox1',10)"
+        
+        >
+     </div>
+
+     <script src="./Underwater Treasure Hunt.js"></script>
+    
+</body>
+</html>
