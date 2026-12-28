@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e8f8e8, #a8e6a3);
+}
+
+h1 {
+  color: #1f5e24;
+  margin-bottom: 24px;
+}
+
+.nursery-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.settings-box {
+  background-color: #fffde7;
+  border: 2px dashed #4caf50;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.settings-box input,
+.settings-box select {
+  padding: 8px;
+  border: 1px solid #81c784;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.garden-box {
+  background-color: #ffffff;
+  border: 3px solid #4caf50;
+  border-radius: 20px;
+  padding: 24px;
+  width: 280px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+.garden-box img {
+  height: 180px;
+  object-fit: contain;
+}
+
+#name {
+  margin: 10px 0 6px;
+  color: #2e7d32;
+}
+
+#message {
+  color: #555;
+  font-style: italic;
+  min-height: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1b5e20;
+}

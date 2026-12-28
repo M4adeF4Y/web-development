@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechGear Pro — Modern Store</title>
+  <link rel="stylesheet" href="TechGear.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">⚡ Tech<span>Gear</span></div>
+    <div class="nav-actions">
+      <input type="search" id="search-input" placeholder="Search gear..." aria-label="Search products">
+      <div class="cart-badge">
+        Cart: <span id="nav-count">0</span> items
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Level Up Your <span>Setup</span></h1>
+    <p>From everyday gear to ultra-luxury hardware. Click any product below to add it straight to your cart.</p>
+    <div class="filter-bar">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="everyday">Everyday Gear</button>
+      <button class="filter-btn" type="button" data-filter="high-end">High-End Tech</button>
+      <button class="filter-btn" type="button" data-filter="luxury">Ultra-Luxury</button>
+    </div>
+  </header>
+
+  <!-- Main Store Layout -->
+  <main class="container">
+
+    <!-- Product Grid (Left Side) -->
+    <section class="products">
+
+      <!-- Batch 1: Everyday Gear -->
+      <div class="card" data-name="Gaming Mouse" data-price="25" data-category="everyday">
+        <span class="badge">Best Seller</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&q=80" alt="Gaming Mouse" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Pro Wireless Mouse</h3>
+          <p class="desc">Ultra-lightweight with RGB lighting.</p>
+          <div class="card-footer">
+            <span class="price">$25</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Mechanical Keyboard" data-price="60" data-category="everyday">
+        <span class="badge hot">Hot</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&q=80" alt="Mechanical Keyboard" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Mechanical Keyboard</h3>
+          <p class="desc">Tactile switches &amp; aluminum frame.</p>
+          <div class="card-footer">
+            <span class="price">$60</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Gaming Headset" data-price="45" data-category="everyday">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80" alt="Gaming Headset" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Studio Headset</h3>
+          <p class="desc">Surround sound &amp; noise cancelling.</p>
+          <div class="card-footer">
+            <span class="price">$45</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Desk Mat" data-price="15" data-category="everyday">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=500&q=80" alt="Desk Mat" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Minimal Desk Mat</h3>
+          <p class="desc">Waterproof extended smooth surface.</p>
+          <div class="card-footer">
+            <span class="price">$15</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Smart Speaker" data-price="35" data-category="everyday">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1589003077984-894e133dabab?w=500&q=80" alt="Smart Speaker" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Compact Speaker</h3>
+          <p class="desc">Deep bass Bluetooth desk audio.</p>
+          <div class="card-footer">
+            <span class="price">$35</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="USB-C Hub" data-price="20" data-category="everyday">
+        <span class="badge new">New</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1625842268584-8f3296236761?w=500&q=80" alt="USB-C Hub" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>7-in-1 USB Hub</h3>
+          <p class="desc">HDMI, USB 3.0 &amp; SD card slots.</p>
+          <div class="card-footer">
+            <span class="price">$20</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Batch 2: High-End Tech -->
+      <div class="card" data-name="RTX 4090 Gaming PC" data-price="2499" data-category="high-end">
+        <span class="badge hot">Luxury</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=500&q=80" alt="Gaming PC" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Ultimate Gaming PC</h3>
+          <p class="desc">Liquid-cooled tower with RTX graphics.</p>
+          <div class="card-footer">
+            <span class="price">$2,499</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="MacBook Pro 16" data-price="2399" data-category="high-end">
+        <span class="badge">Pro</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&q=80" alt="Laptop" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>MacBook Pro 16"</h3>
+          <p class="desc">M-series chip, Liquid Retina XDR display.</p>
+          <div class="card-footer">
+            <span class="price">$2,399</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="49-inch Curved Monitor" data-price="1199" data-category="high-end">
+        <span class="badge new">New</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500&q=80" alt="Ultrawide Monitor" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>49" Ultrawide Monitor</h3>
+          <p class="desc">240Hz OLED curved gaming display.</p>
+          <div class="card-footer">
+            <span class="price">$1,199</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Sony 4K Mirrorless Camera" data-price="1850" data-category="high-end">
+        <span class="badge hot">Hot</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&q=80" alt="Camera" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>4K Mirrorless Camera</h3>
+          <p class="desc">Full-frame sensor for pro photography.</p>
+          <div class="card-footer">
+            <span class="price">$1,850</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="VR Headset Pro" data-price="999" data-category="high-end">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=500&q=80" alt="VR Headset" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>VR Headset Pro</h3>
+          <p class="desc">4K per eye mixed-reality headset.</p>
+          <div class="card-footer">
+            <span class="price">$999</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Pro Cinema Drone" data-price="1599" data-category="high-end">
+        <span class="badge">Limited</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=500&q=80" alt="Drone" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Pro Cinema Drone</h3>
+          <p class="desc">8K aerial camera with obstacle avoidance.</p>
+          <div class="card-footer">
+            <span class="price">$1,599</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Batch 3: Ultra-Luxury Items -->
+      <div class="card" data-name="85-inch 8K OLED TV" data-price="4999" data-category="luxury">
+        <span class="badge hot">Luxury</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500&q=80" alt="8K OLED TV" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>85" 8K OLED TV</h3>
+          <p class="desc">Ultra-thin cinema screen with Dolby Atmos.</p>
+          <div class="card-footer">
+            <span class="price">$4,999</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Custom Gaming Desk Setup" data-price="6500" data-category="luxury">
+        <span class="badge">Pro</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=500&q=80" alt="Gaming Setup" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Full Dual-PC Desk Setup</h3>
+          <p class="desc">Motorized desk, dual monitors &amp; RGB studio.</p>
+          <div class="card-footer">
+            <span class="price">$6,500</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Luxury Mechanical Watch" data-price="12500" data-category="luxury">
+        <span class="badge hot">VIP</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=500&q=80" alt="Luxury Watch" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Swiss Chronograph Watch</h3>
+          <p class="desc">Automatic movement with sapphire glass.</p>
+          <div class="card-footer">
+            <span class="price">$12,500</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Pro Electric Bike" data-price="3800" data-category="luxury">
+        <span class="badge new">New</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=500&q=80" alt="Electric Bike" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Carbon E-Bike Pro</h3>
+          <p class="desc">80-mile range with hydraulic disc brakes.</p>
+          <div class="card-footer">
+            <span class="price">$3,800</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Leica Rangefinder Camera" data-price="8995" data-category="luxury">
+        <span class="badge">Limited</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=500&q=80" alt="Leica Camera" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Studio Rangefinder</h3>
+          <p class="desc">Hand-crafted metal body &amp; prime lens.</p>
+          <div class="card-footer">
+            <span class="price">$8,995</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="High-End Home Audio System" data-price="7200" data-category="luxury">
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?w=500&q=80" alt="Home Audio" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Hi-Fi Tower Speakers</h3>
+          <p class="desc">Studio-grade acoustics &amp; wireless sub.</p>
+          <div class="card-footer">
+            <span class="price">$7,200</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Apple Studio Display Pro" data-price="3499" data-category="luxury">
+        <span class="badge">Pro</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=500&q=80" alt="Studio Display" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>6K Reference Monitor</h3>
+          <p class="desc">Color-accurate HDR grading display.</p>
+          <div class="card-footer">
+            <span class="price">$3,499</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="Commercial Espresso Machine" data-price="4200" data-category="luxury">
+        <span class="badge hot">Hot</span>
+        <div class="img-box">
+          <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500&q=80" alt="Espresso Machine" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>Dual-Boiler Espresso</h3>
+          <p class="desc">Stainless steel cafe-grade coffee maker.</p>
+          <div class="card-footer">
+            <span class="price">$4,200</span>
+            <button class="add-btn" type="button">+ Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Sticky Glass Cart Sidebar (Right Side) -->
+    <aside class="cart">
+      <div class="cart-header">
+        <h2>Your Cart 🛒</h2>
+        <span id="item-count">0 items</span>
+      </div>
+
+      <ul id="cart-items">
+        <li id="empty-msg">Your cart is empty. Click a product to add it!</li>
+      </ul>
+
+      <div class="cart-summary">
+        <div class="total-row">
+          <span>Total Price</span>
+          <span class="total-amount">$<span id="total-price">0</span></span>
+        </div>
+        <button class="checkout-btn" type="button">Checkout Now</button>
+        <button class="clear-btn" type="button">Clear Cart</button>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Toast Popup Notification -->
+  <div id="toast" role="status" aria-live="polite">Added to cart!</div>
+
+  <script src="TechGear.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Virtual Plant Nursery</title>
+  <link rel="stylesheet" href="Virtual Plant Nursery.css">
+</head>
+<body>
+  <h1>My Virtual Plant Nursery</h1>
+
+  <div class="nursery-container">
+    <!-- Settings Box -->
+    <div class="settings-box">
+      <label for="plantName">Plant Name:</label>
+      <input id="plantName" type="text" value="Sunny" oninput="renamePlant()">
+
+      <label for="plantType">Choose Flower:</label>
+      <select id="plantType" onchange="resetPlant()">
+        <option value="sunflower">Sunflower</option>
+        <option value="rose">Rose</option>
+        <option value="tulip">Tulip</option>
+      </select>
+    </div>
+
+    <!-- Garden Box -->
+    <div class="garden-box">
+      <img id="plant" src="seed.png" alt="Plant" width="180">
+      <h2 id="name">Sunny</h2>
+      <h3>Water Level: <span id="water">0</span> / 3</h3>
+      <p id="message">Water your seed!</p>
+
+      <div class="buttons">
+        <button onclick="waterPlant()">Water Plant</button>
+        <button onclick="resetPlant()">Grow Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="Virtual Plant Nursery.js"></script>
+</body>
+</html>
